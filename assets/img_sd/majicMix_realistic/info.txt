@@ -1,0 +1,29 @@
+https://civitai.com/models/43331/majicmix-realistic
+
+
+推荐参数 Recommended Parameters for V7:
+Sampler: Euler a, Euler, restart
+
+Steps: 20~40
+
+Hires upscaler: ESRGAN 4x or 4x-UltraSharp or 8x_NMKD-Superscale_150000_G
+
+Hires upscale: 2+
+
+Hires steps: 15+
+
+Hires denoising strength: 0.05~0.5
+
+clip skip 2
+
+如果要修复脸部，请使用after detailer.
+If your face comes out badly, use after detailer instead of face restoration.
+https://github.com/Bing-su/adetailer
+
+我习惯开启Dynamic Thresholding来更好控制cfg值，1~20都可以尝试一下。
+Use Dynmaic Thresholding to control CFG. You can try from 1~20.
+https://github.com/mcmonkeyprojects/sd-dynamic-thresholding
+
+如果要添加滤镜效果、噪点，请使用BMAB.
+If you want to add noise like me, use BMAB.
+GitHub - portu-sim/sd-webui-bmab: Auto masking and inpainting for person, face, hand. Resizing image using detection model.

@@ -1,0 +1,49 @@
+https://civitai.com/models/2404513/i2v-first-last-frame-loop-upscale-and-interpolate-or-all-in-one-wan-22-workflow
+
+
+Yeah I know, that's a big jump from 1.0 to 4.1. I didn't release all those versions but since this is probably going to be the final one, here it is.
+
+🎬 fatberg_slim I2V / FLF / Loop Workflow – v4.1 Update
+
+v1.0 did what it should, but if you were new to it, you had to flip a lot of switches. Worst of all, the Loop mode only ran after you disabled every save video and save last frame group. v4.1 fixes that. Same results, much less clicking. 🙌
+
+✨ What's new
+
+🎛️ New Switchboard (integrated into the control center)
+The four old group bypassers are gone. There are now three clearly labeled switches:
+
+1 · MODE: pick Image 2 Video, First Last Frame or Loop. Exactly one is active at a time and the others are muted automatically.
+
+2 · MODEL TYPE: Safetensors/FP8 or GGUF. The matching text encoder switches with it.
+
+3 · EXTRAS: Save 16 FPS Video, Save Last Frame, RTX Upscale, GIMM Interpolation and Batch Image Loader, each on or off as you like.
+
+🔀 One shared output for all modes
+I2V, FLF and Loop now all run into the same output section. Upscaling, interpolation and saving work in every mode, and you never have to disable output groups again when you change the mode. ✅
+
+🖼️ Save Last Frame works everywhere
+It now grabs the real last frame based on the actual frame count. It's most useful for I2V, but it no longer breaks anything in the other modes.
+
+📂 Smarter Batch Image Loader
+Switch it on and it automatically takes priority over the single Load Image node. There's nothing else to disable.
+
+⚙️ CFG is now a float
+Values like 1.5 or 3.5 are now possible.
+
+🚀 How to use
+
+1️⃣ Control Center: Set width, height, length, CFG, steps and split steps. Select your VAE, text encoder and video models from the dropdowns so they match the files on your drive. Pick your mode and model type, then switch on the extras you want. 💾 Make sure Save 16 FPS Video is on if you want the raw video saved.
+
+2️⃣ Speed LoRAs: Switch individual LoRAs on or off with the toggles inside the two loaders. Don't disable the whole group.
+
+3️⃣ Your mode: Load your image(s), write your prompt, add your LoRAs in that mode's Power Lora Loaders, and hit Run. ▶️
+
+💡 Tips
+
+⏱️ Video length: 17 = 1 s, 33 = 2 s, 49 = 3 s, 65 = 4 s, 81 = 5 s, 97 = 6 s, 113 = 7 s (at 16 fps). Any value of 4·n + 1 works, e.g. 41 ≈ 2.5 s.
+
+🔁 Loop: The seam between the last and first frame is interpolated automatically. The sliders in the loop section control how many frames are skipped and how many transition frames are added.
+
+🧵 Longform videos: Turn on Save Last Frame in I2V and use that frame as the start image of your next run.
+
+Have fun and let me know how it works for you! 💜

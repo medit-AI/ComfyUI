@@ -1,0 +1,2115 @@
+{
+  "id": 1,
+  "revision": 0,
+  "last_node_id": 821,
+  "last_link_id": 73,
+  "nodes": [
+    {
+      "id": 97,
+      "type": "CLIPLoaderGGUF",
+      "pos": [
+        472.7609807794729,
+        398.31648161917
+      ],
+      "size": [
+        240,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            1,
+            2,
+            3,
+            69,
+            72
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI-GGUF",
+        "ver": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a",
+        "Node name for S&R": "CLIPLoaderGGUF"
+      },
+      "widgets_values": [
+        "umt5-xxl-encoder-Q5_K_M.gguf",
+        "wan"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 39,
+      "type": "VAELoader",
+      "pos": [
+        472.7609807794729,
+        598.3164816191709
+      ],
+      "size": [
+        240,
+        100
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            10,
+            30
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "wan_2.1_vae.safetensors"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 107,
+      "type": "WanImageToVideo",
+      "pos": [
+        3150,
+        250
+      ],
+      "size": [
+        320,
+        220
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 8
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 9
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 10
+        },
+        {
+          "name": "clip_vision_output",
+          "shape": 7,
+          "type": "CLIP_VISION_OUTPUT",
+          "link": null
+        },
+        {
+          "name": "start_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 5
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 6
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            17,
+            26
+          ]
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "slot_index": 1,
+          "links": [
+            18,
+            27
+          ]
+        },
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "slot_index": 2,
+          "links": [
+            19
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "WanImageToVideo"
+      },
+      "widgets_values": [
+        81,
+        1,
+        81,
+        1
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 460,
+      "type": "PathchSageAttentionKJ",
+      "pos": [
+        1700,
+        100
+      ],
+      "size": [
+        230,
+        100
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 70
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            12
+          ]
+        }
+      ],
+      "title": "SageAttention HIGH",
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "ff79c7332d7ea4aa85097a88fb09359f28cb487e",
+        "Node name for S&R": "PathchSageAttentionKJ"
+      },
+      "widgets_values": [
+        "auto",
+        false
+      ],
+      "color": "#1a2a1a"
+    },
+    {
+      "id": 501,
+      "type": "WanVideoNAG",
+      "pos": [
+        1980,
+        100
+      ],
+      "size": [
+        220,
+        150
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 12
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            14
+          ]
+        }
+      ],
+      "title": "NAG HIGH",
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "ff79c7332d7ea4aa85097a88fb09359f28cb487e",
+        "Node name for S&R": "WanVideoNAG"
+      },
+      "widgets_values": [
+        11,
+        0.25,
+        2.5,
+        "default"
+      ],
+      "color": "#1a2a1a"
+    },
+    {
+      "id": 54,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        2260,
+        100
+      ],
+      "size": [
+        210,
+        100
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "ModelSamplingSD3"
+      },
+      "widgets_values": [
+        5
+      ],
+      "color": "#1a2a1a"
+    },
+    {
+      "id": 402,
+      "type": "ApplyFBCacheOnModel",
+      "pos": [
+        2500,
+        100
+      ],
+      "size": [
+        268,
+        160
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 15
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            16
+          ]
+        }
+      ],
+      "title": "FBCache HIGH",
+      "properties": {
+        "cnr_id": "wavespeed",
+        "ver": "8253745127785d820cff0a9621d1537a5aae5424",
+        "Node name for S&R": "ApplyFBCacheOnModel"
+      },
+      "widgets_values": [
+        "diffusion_model",
+        0.12,
+        0,
+        1,
+        -1
+      ],
+      "color": "#1a2a1a"
+    },
+    {
+      "id": 502,
+      "type": "WanVideoNAG",
+      "pos": [
+        1980,
+        450
+      ],
+      "size": [
+        220,
+        150
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 21
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            23
+          ]
+        }
+      ],
+      "title": "NAG LOW",
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "ff79c7332d7ea4aa85097a88fb09359f28cb487e",
+        "Node name for S&R": "WanVideoNAG"
+      },
+      "widgets_values": [
+        11,
+        0.25,
+        2.5,
+        "default"
+      ],
+      "color": "#1a1a2a"
+    },
+    {
+      "id": 55,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        2260,
+        450
+      ],
+      "size": [
+        210,
+        100
+      ],
+      "flags": {},
+      "order": 29,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "ModelSamplingSD3"
+      },
+      "widgets_values": [
+        5
+      ],
+      "color": "#1a1a2a"
+    },
+    {
+      "id": 403,
+      "type": "ApplyFBCacheOnModel",
+      "pos": [
+        2500,
+        450
+      ],
+      "size": [
+        268,
+        160
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 24
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            25
+          ]
+        }
+      ],
+      "title": "FBCache LOW",
+      "properties": {
+        "cnr_id": "wavespeed",
+        "ver": "8253745127785d820cff0a9621d1537a5aae5424",
+        "Node name for S&R": "ApplyFBCacheOnModel"
+      },
+      "widgets_values": [
+        "diffusion_model",
+        0.12,
+        0,
+        1,
+        -1
+      ],
+      "color": "#1a1a2a"
+    },
+    {
+      "id": 601,
+      "type": "Note",
+      "pos": [
+        1718.3976560711026,
+        -21.081896720445965
+      ],
+      "size": [
+        900,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "HIGH PASS — euler / CFG 1.5 / steps 0 to 2",
+      "properties": {},
+      "widgets_values": [
+        "HIGH PASS: euler / CFG 1.5 / steps 0-2 (composition & motion)"
+      ],
+      "color": "#1a2a1a",
+      "bgcolor": "#2a3d2a"
+    },
+    {
+      "id": 710,
+      "type": "Note",
+      "pos": [
+        914.1566774142345,
+        -172.86809022761582
+      ],
+      "size": [
+        640,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "How to use LoRAs",
+      "properties": {},
+      "widgets_values": [
+        "LoRAs: 4 HIGH slots + 4 LOW slots. Select matching HIGH/LOW files.\nUniversal LoRAs (no HIGH/LOW): same file in both nodes.\nSet 'None' to skip. STRENGTH: 1-3 LoRAs=1.0 | 4=0.7\nRequires: rgthree-comfy (install via Manager)"
+      ],
+      "color": "#332",
+      "bgcolor": "#443"
+    },
+    {
+      "id": 603,
+      "type": "Note",
+      "pos": [
+        1693.321671690106,
+        236.6783665237408
+      ],
+      "size": [
+        252.9,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "SageAttention — keep on AUTO",
+      "properties": {},
+      "widgets_values": [
+        "SageAttention: keep on AUTO for all GPUs."
+      ],
+      "color": "#2a1a1a",
+      "bgcolor": "#3d2a2a"
+    },
+    {
+      "id": 604,
+      "type": "Note",
+      "pos": [
+        2507.7913448143627,
+        281.20070811175435
+      ],
+      "size": [
+        220,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "FBCache threshold 0.12",
+      "properties": {},
+      "widgets_values": [
+        "FBCache 0.12: reuses attention when change < threshold."
+      ],
+      "color": "#1a1a1a",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 609,
+      "type": "Note",
+      "pos": [
+        2747.943901828199,
+        5.143751549953729
+      ],
+      "size": [
+        392.9,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Step split 2 HIGH + 4 LOW — do not change to 50/50",
+      "properties": {},
+      "widgets_values": [
+        "Step split: 2 HIGH + 4 LOW. More LOW = better face consistency."
+      ],
+      "color": "#1a1a1a",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 106,
+      "type": "LoadImage",
+      "pos": [
+        472.7609807794729,
+        18.316481619170347
+      ],
+      "size": [
+        237,
+        130
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            4
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "input_image.png",
+        "image"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 405,
+      "type": "WanVideoImageResizeToClosest",
+      "pos": [
+        774.9870902161039,
+        -25.092824357450752
+      ],
+      "size": [
+        280,
+        150
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            5
+          ]
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "slot_index": 1,
+          "links": [
+            6
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "slot_index": 2,
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI-WanVideoWrapper",
+        "ver": "df8f3e49daaad117cf3090cc916c83f3d001494c",
+        "Node name for S&R": "WanVideoImageResizeToClosest"
+      },
+      "widgets_values": [
+        480,
+        832,
+        "keep_input"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 6,
+      "type": "CLIPTextEncode",
+      "pos": [
+        760.4081956689637,
+        184.77070513572258
+      ],
+      "size": [
+        420,
+        160
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            8
+          ]
+        }
+      ],
+      "title": "Positive Prompt",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "YOUR ANIMATION PROMPT HERE\nexample: strong wind blowing her long hair violently, she raises her hand to her face"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 7,
+      "type": "CLIPTextEncode",
+      "pos": [
+        757.1723801490756,
+        393.87010702407787
+      ],
+      "size": [
+        420,
+        160
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            9
+          ]
+        }
+      ],
+      "title": "Negative Prompt",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走, flickering, jittering, identity drift, motion blur, watermark, text, logo, inconsistent character, frame hopping, morphing face, unstable eyes, shifting pupils, warped lips, asymmetrical features, melting face, face distortion, changing eye color, inconsistent facial features"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 99,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        4625.676556899379,
+        240.20759878676827
+      ],
+      "size": [
+        300,
+        334
+      ],
+      "flags": {},
+      "order": 39,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 67
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null
+        }
+      ],
+      "title": "Output MP4",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.9",
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "widgets_values": {
+        "frame_rate": 32,
+        "loop_count": 0,
+        "filename_prefix": "WAN22_Remix/output",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 17,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": ""
+      },
+      "color": "#2a1f10"
+    },
+    {
+      "id": 608,
+      "type": "Note",
+      "pos": [
+        147.50711165041784,
+        93.26112251801688
+      ],
+      "size": [
+        300,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Auto-crops to 480x848",
+      "properties": {},
+      "widgets_values": [
+        "Image is auto-adapted to any orientation (portrait, landscape, square)."
+      ],
+      "color": "#1f1f1f",
+      "bgcolor": "#2e2e2e"
+    },
+    {
+      "id": 605,
+      "type": "Note",
+      "pos": [
+        479.2017915163336,
+        707.609918676226
+      ],
+      "size": [
+        220,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "NAG Negative",
+      "properties": {},
+      "widgets_values": [
+        "NAG uses same text as negative. Keep identical."
+      ],
+      "color": "#1a1a1a",
+      "bgcolor": "#2a2a2a"
+    },
+    {
+      "id": 600,
+      "type": "Note",
+      "pos": [
+        414.167210379595,
+        -51.718872076975984
+      ],
+      "size": [
+        350,
+        100
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 10,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "START HERE",
+      "properties": {},
+      "widgets_values": [
+        "1. Load your image in LoadImage (node 106)\n2. Write your animation prompt in Positive Prompt (node 6)\n3. Queue and wait (~10 min on 8GB GPU with full pipeline)\nv2.0: Added 12 LoRA slots, FastUnsharpSharpen, auto-orientation"
+      ],
+      "color": "#1a2810",
+      "bgcolor": "#2a3d18"
+    },
+    {
+      "id": 461,
+      "type": "PathchSageAttentionKJ",
+      "pos": [
+        1721.54901677912,
+        462.121212121212
+      ],
+      "size": [
+        230,
+        100
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 73
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            21
+          ]
+        }
+      ],
+      "title": "SageAttention LOW",
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "ff79c7332d7ea4aa85097a88fb09359f28cb487e",
+        "Node name for S&R": "PathchSageAttentionKJ"
+      },
+      "widgets_values": [
+        "auto",
+        false
+      ],
+      "color": "#1a1a2a"
+    },
+    {
+      "id": 602,
+      "type": "Note",
+      "pos": [
+        1705.5653118054252,
+        364.3820579446646
+      ],
+      "size": [
+        900,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "LOW PASS — heun / CFG 1.0 / steps 2 to 6",
+      "properties": {},
+      "widgets_values": [
+        "LOW PASS: heun / CFG 1.0 / steps 2-6 (facial detail & identity)"
+      ],
+      "color": "#1a1a2a",
+      "bgcolor": "#2a2a3d"
+    },
+    {
+      "id": 820,
+      "type": "Lora Loader Stack (rgthree)",
+      "pos": [
+        1297.823352218921,
+        17.904804442015347
+      ],
+      "size": [
+        300,
+        250
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 68
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 69
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            70
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": []
+        }
+      ],
+      "title": "HIGH LoRAs (4 slots)",
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "8ff50e4521881eca1fe26aec9615fc9362474931",
+        "Node name for S&R": "Lora Loader Stack (rgthree)"
+      },
+      "widgets_values": [
+        "None",
+        1,
+        "None",
+        1,
+        "None",
+        1,
+        "None",
+        1
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 57,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        2782.4488044507575,
+        16.74317078813716
+      ],
+      "size": [
+        324.9,
+        334
+      ],
+      "flags": {},
+      "order": 32,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 16
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 17
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 18
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            28
+          ]
+        }
+      ],
+      "title": "KSampler HIGH — euler CFG 1.5 steps 0→2",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "enable",
+        193945007937647,
+        "randomize",
+        6,
+        1.5,
+        "euler",
+        "beta",
+        0,
+        2,
+        "enable"
+      ],
+      "color": "#1a2a1a"
+    },
+    {
+      "id": 58,
+      "type": "KSamplerAdvanced",
+      "pos": [
+        2788.081054687499,
+        413.23560164919945
+      ],
+      "size": [
+        324.9,
+        334
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 25
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 26
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 27
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 0,
+          "links": [
+            29
+          ]
+        }
+      ],
+      "title": "KSampler LOW — heun CFG 1.0 steps 2→6",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "KSamplerAdvanced"
+      },
+      "widgets_values": [
+        "disable",
+        193945007937647,
+        "randomize",
+        6,
+        1,
+        "heun",
+        "beta",
+        2,
+        10000,
+        "disable"
+      ],
+      "color": "#1a1a2a"
+    },
+    {
+      "id": 310,
+      "type": "FL_RIFE",
+      "pos": [
+        4349.469862725705,
+        391.1551625167765
+      ],
+      "size": [
+        240,
+        130
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 66
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            67
+          ]
+        }
+      ],
+      "title": "RIFE x2",
+      "properties": {
+        "cnr_id": "comfyui_fill-nodes",
+        "ver": "1fc6ea0b0dec4ec9eec5b86cc737422cd80b6523",
+        "Node name for S&R": "FL_RIFE"
+      },
+      "widgets_values": [
+        "rife49",
+        2,
+        false
+      ],
+      "color": "#233",
+      "bgcolor": "#344"
+    },
+    {
+      "id": 301,
+      "type": "ImageUpscaleWithModel",
+      "pos": [
+        4085.9962413864,
+        348.64508086576865
+      ],
+      "size": [
+        240,
+        100
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 64
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 63
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            65
+          ]
+        }
+      ],
+      "title": "4x Upscale",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "ImageUpscaleWithModel"
+      },
+      "widgets_values": [],
+      "color": "#233",
+      "bgcolor": "#344"
+    },
+    {
+      "id": 302,
+      "type": "ImageScaleBy",
+      "pos": [
+        4100.070988915228,
+        484.0135286232383
+      ],
+      "size": [
+        214,
+        82
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 65
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            66
+          ]
+        }
+      ],
+      "title": "Scale x0.5 = net 2x",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "ImageScaleBy"
+      },
+      "widgets_values": [
+        "lanczos",
+        0.5
+      ]
+    },
+    {
+      "id": 300,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        3787.1610213816803,
+        444.3693923725177
+      ],
+      "size": [
+        263.9,
+        100
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "slot_index": 0,
+          "links": [
+            42,
+            60,
+            60,
+            64
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "4x-UltraSharp.pth"
+      ],
+      "color": "#2a1f10"
+    },
+    {
+      "id": 104,
+      "type": "FastUnsharpSharpen",
+      "pos": [
+        3803.586828571617,
+        321.424134529435
+      ],
+      "size": [
+        220,
+        82
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 58
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            59,
+            59,
+            63
+          ]
+        }
+      ],
+      "title": "Sharpen (0.4)",
+      "properties": {
+        "aux_id": "vrgamegirl19/comfyui-vrgamedevgirl",
+        "ver": "c2550d270b46661f33f667c9896518efafc8ce03",
+        "Node name for S&R": "FastUnsharpSharpen"
+      },
+      "widgets_values": [
+        0.4,
+        false
+      ]
+    },
+    {
+      "id": 607,
+      "type": "Note",
+      "pos": [
+        3694.3570926550665,
+        226.37711357347897
+      ],
+      "size": [
+        750,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Post-Process Pipeline",
+      "properties": {},
+      "widgets_values": [
+        "POST-PROCESS: Sharpen -> 4x Upscale -> Scale 0.5x (net 2x) -> RIFE x2.\nTo disable upscale: right-click '4x Upscale' AND 'Scale x0.5' -> Bypass.\nTo disable RIFE: right-click 'RIFE x2' -> Bypass."
+      ],
+      "color": "#332",
+      "bgcolor": "#443"
+    },
+    {
+      "id": 8,
+      "type": "VAEDecode",
+      "pos": [
+        3526.346405205711,
+        365.5784976158302
+      ],
+      "size": [
+        210,
+        130
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 29
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            41,
+            58
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": [],
+      "color": "#2a1f10"
+    },
+    {
+      "id": 817,
+      "type": "Note",
+      "pos": [
+        4178.730535859325,
+        616.342115385096
+      ],
+      "size": [
+        248.28384563657437,
+        90.07699296268595
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {},
+      "widgets_values": [
+        "     WAN 2.2 I2V 8GB v2.0 by Antarez \n 1-Click Install Pack available on Ko-fi\n    --> https://ko-fi.com/antarez <--"
+      ],
+      "color": "#1a1a2e",
+      "bgcolor": "#0d0d17"
+    },
+    {
+      "id": 500,
+      "type": "CLIPTextEncode",
+      "pos": [
+        752.9264297695509,
+        621.7079521998902
+      ],
+      "size": [
+        436.7251471029351,
+        145.9240325597442
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            13,
+            22
+          ]
+        }
+      ],
+      "title": "NAG Negative",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.16.3",
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走, flickering, jittering, identity drift, motion blur, watermark, text, logo, inconsistent character, frame hopping, morphing face, unstable eyes, shifting pupils, warped lips, asymmetrical features, melting face, face distortion, changing eye color, inconsistent facial features"
+      ],
+      "color": "#1f1f1f"
+    },
+    {
+      "id": 821,
+      "type": "Lora Loader Stack (rgthree)",
+      "pos": [
+        1295.3712697843803,
+        310.86757822626726
+      ],
+      "size": [
+        300,
+        250
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 71
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 72
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            73
+          ]
+        },
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 1,
+          "links": []
+        }
+      ],
+      "title": "LOW LoRAs (4 slots)",
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "8ff50e4521881eca1fe26aec9615fc9362474931",
+        "Node name for S&R": "Lora Loader Stack (rgthree)"
+      },
+      "widgets_values": [
+        "None",
+        1,
+        "None",
+        1,
+        "None",
+        1,
+        "None",
+        1
+      ],
+      "color": "#332",
+      "bgcolor": "#553"
+    },
+    {
+      "id": 77,
+      "type": "UnetLoaderGGUF",
+      "pos": [
+        1310.2498825199302,
+        607.69751083332
+      ],
+      "size": [
+        280,
+        100
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            44,
+            68
+          ]
+        }
+      ],
+      "title": "HIGH Model",
+      "properties": {
+        "cnr_id": "ComfyUI-GGUF",
+        "ver": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a",
+        "Node name for S&R": "UnetLoaderGGUF"
+      },
+      "widgets_values": [
+        "wan22RemixT2VI2V_i2vHighV21-Q3_K_M.gguf"
+      ],
+      "color": "#1a2a1a"
+    },
+    {
+      "id": 103,
+      "type": "UnetLoaderGGUF",
+      "pos": [
+        1311.7929698092878,
+        737.9959010899204
+      ],
+      "size": [
+        280,
+        100
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            51,
+            71
+          ]
+        }
+      ],
+      "title": "LOW Model",
+      "properties": {
+        "cnr_id": "ComfyUI-GGUF",
+        "ver": "6ea2651e7df66d7585f6ffee804b20e92fb38b8a",
+        "Node name for S&R": "UnetLoaderGGUF"
+      },
+      "widgets_values": [
+        "wan22RemixT2VI2V_i2vLowV21-Q3_K_M.gguf"
+      ],
+      "color": "#1a1a2a"
+    }
+  ],
+  "links": [
+    [
+      1,
+      97,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      97,
+      0,
+      7,
+      0,
+      "CLIP"
+    ],
+    [
+      3,
+      97,
+      0,
+      500,
+      0,
+      "CLIP"
+    ],
+    [
+      4,
+      106,
+      0,
+      405,
+      0,
+      "IMAGE"
+    ],
+    [
+      5,
+      405,
+      0,
+      107,
+      4,
+      "IMAGE"
+    ],
+    [
+      6,
+      405,
+      1,
+      107,
+      5,
+      "INT"
+    ],
+    [
+      7,
+      405,
+      2,
+      107,
+      6,
+      "INT"
+    ],
+    [
+      8,
+      6,
+      0,
+      107,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      9,
+      7,
+      0,
+      107,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      10,
+      39,
+      0,
+      107,
+      2,
+      "VAE"
+    ],
+    [
+      12,
+      460,
+      0,
+      501,
+      0,
+      "MODEL"
+    ],
+    [
+      13,
+      500,
+      0,
+      501,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      14,
+      501,
+      0,
+      54,
+      0,
+      "MODEL"
+    ],
+    [
+      15,
+      54,
+      0,
+      402,
+      0,
+      "MODEL"
+    ],
+    [
+      16,
+      402,
+      0,
+      57,
+      0,
+      "MODEL"
+    ],
+    [
+      17,
+      107,
+      0,
+      57,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      18,
+      107,
+      1,
+      57,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      19,
+      107,
+      2,
+      57,
+      3,
+      "LATENT"
+    ],
+    [
+      21,
+      461,
+      0,
+      502,
+      0,
+      "MODEL"
+    ],
+    [
+      22,
+      500,
+      0,
+      502,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      23,
+      502,
+      0,
+      55,
+      0,
+      "MODEL"
+    ],
+    [
+      24,
+      55,
+      0,
+      403,
+      0,
+      "MODEL"
+    ],
+    [
+      25,
+      403,
+      0,
+      58,
+      0,
+      "MODEL"
+    ],
+    [
+      26,
+      107,
+      0,
+      58,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      27,
+      107,
+      1,
+      58,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      28,
+      57,
+      0,
+      58,
+      3,
+      "LATENT"
+    ],
+    [
+      29,
+      58,
+      0,
+      8,
+      0,
+      "LATENT"
+    ],
+    [
+      30,
+      39,
+      0,
+      8,
+      1,
+      "VAE"
+    ],
+    [
+      58,
+      8,
+      0,
+      104,
+      0,
+      "IMAGE"
+    ],
+    [
+      63,
+      104,
+      0,
+      301,
+      1,
+      "IMAGE"
+    ],
+    [
+      64,
+      300,
+      0,
+      301,
+      0,
+      "UPSCALE_MODEL"
+    ],
+    [
+      65,
+      301,
+      0,
+      302,
+      0,
+      "IMAGE"
+    ],
+    [
+      66,
+      302,
+      0,
+      310,
+      0,
+      "IMAGE"
+    ],
+    [
+      67,
+      310,
+      0,
+      99,
+      0,
+      "IMAGE"
+    ],
+    [
+      68,
+      77,
+      0,
+      820,
+      0,
+      "MODEL"
+    ],
+    [
+      69,
+      97,
+      0,
+      820,
+      1,
+      "CLIP"
+    ],
+    [
+      70,
+      820,
+      0,
+      460,
+      0,
+      "MODEL"
+    ],
+    [
+      71,
+      103,
+      0,
+      821,
+      0,
+      "MODEL"
+    ],
+    [
+      72,
+      97,
+      0,
+      821,
+      1,
+      "CLIP"
+    ],
+    [
+      73,
+      821,
+      0,
+      461,
+      0,
+      "MODEL"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "INPUT",
+      "bounding": [
+        452.7609807794729,
+        -71.68351838082964,
+        756.4321330257025,
+        920.448890034489
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "LoRAs",
+      "bounding": [
+        1231.4597158552856,
+        -59.805628130782736,
+        425.6627452548521,
+        911.1537205072489
+      ],
+      "color": "#5a8a5a",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "HIGH PASS",
+      "bounding": [
+        1680,
+        30,
+        1452.4486363098304,
+        333.6669820990444
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "LOW PASS",
+      "bounding": [
+        1680,
+        380,
+        1449.999630089963,
+        294.24223928740537
+      ],
+      "color": "#5a8a5a",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "POST-PROCESS",
+      "bounding": [
+        3493.4680545691285,
+        204.74749016039308,
+        1461.2181241489002,
+        368.95702978258817
+      ],
+      "color": "#8a8a5a",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5454545454545516,
+      "offset": [
+        28.99936097620683,
+        341.841302140852
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "frontendVersion": "1.39.19",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}

@@ -1,0 +1,5748 @@
+{
+  "id": "39bee45c-eff0-4d4d-8a08-4349b855f04e",
+  "revision": 0,
+  "last_node_id": 294,
+  "last_link_id": 479,
+  "nodes": [
+    {
+      "id": 38,
+      "type": "CLIPLoader",
+      "pos": [
+        -330,
+        -250
+      ],
+      "size": [
+        280,
+        106
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            270
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "CLIPLoader",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+        "wan",
+        "default"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 148,
+      "type": "easy setNode",
+      "pos": [
+        -40,
+        -250
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 42,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "link": 270
+        }
+      ],
+      "outputs": [],
+      "title": "➡️CLIP",
+      "properties": {
+        "previousName": "CLIP"
+      },
+      "widgets_values": [
+        "CLIP"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 39,
+      "type": "VAELoader",
+      "pos": [
+        -330,
+        -100
+      ],
+      "size": [
+        280,
+        58
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            259
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "VAELoader",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "wan2.2_vae.safetensors"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 141,
+      "type": "easy setNode",
+      "pos": [
+        -40,
+        -100
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 43,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "link": 259
+        }
+      ],
+      "outputs": [],
+      "title": "➡️VAE",
+      "properties": {
+        "previousName": "VAE"
+      },
+      "widgets_values": [
+        "VAE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 125,
+      "type": "easy setNode",
+      "pos": [
+        -40,
+        -60
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 63,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 241
+        }
+      ],
+      "outputs": [],
+      "title": "➡️IMAGE",
+      "properties": {
+        "previousName": "IMAGE"
+      },
+      "widgets_values": [
+        "IMAGE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 127,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        940
+      ],
+      "size": [
+        210,
+        58.9849739074707
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            443
+          ]
+        }
+      ],
+      "title": "⬅️NEW_HEIGHT",
+      "properties": {},
+      "widgets_values": [
+        "NEW_HEIGHT"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 128,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        900
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            442
+          ]
+        }
+      ],
+      "title": "⬅️NEW_WIDTH",
+      "properties": {},
+      "widgets_values": [
+        "NEW_WIDTH"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 139,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        860
+      ],
+      "size": [
+        210,
+        50.00006103515625
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            441
+          ]
+        }
+      ],
+      "title": "⬅️IMAGE",
+      "properties": {},
+      "widgets_values": [
+        "IMAGE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 183,
+      "type": "easy setNode",
+      "pos": [
+        70,
+        850
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 69,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "link": 445
+        }
+      ],
+      "outputs": [],
+      "title": "➡️LATENT",
+      "properties": {
+        "previousName": "LATENT"
+      },
+      "widgets_values": [
+        "LATENT"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 142,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        820
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            440
+          ]
+        }
+      ],
+      "title": "⬅️VAE",
+      "properties": {},
+      "widgets_values": [
+        "VAE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 205,
+      "type": "easy ifElse",
+      "pos": [
+        770,
+        940
+      ],
+      "size": [
+        267.2597961425781,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 91,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_true",
+          "type": "*",
+          "link": 357
+        },
+        {
+          "name": "on_false",
+          "type": "*",
+          "link": 358
+        },
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "boolean"
+          },
+          "link": 359
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            360
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy ifElse",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 206,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        870,
+        940
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 97,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 360
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            367,
+            389
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss"
+      },
+      "widgets_values": [
+        "int(a/16)*16"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 207,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        510,
+        860
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 65,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 361
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 362
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 363
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            371
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss"
+      },
+      "widgets_values": [
+        "(b*c)/a"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 208,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        510,
+        900
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 66,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 364
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 365
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 366
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            380
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss"
+      },
+      "widgets_values": [
+        "(c*a)/b"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 210,
+      "type": "easy convertAnything",
+      "pos": [
+        980,
+        980
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 101,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "link": 367
+        }
+      ],
+      "outputs": [
+        {
+          "label": "string",
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            370
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0104f7f6a9ef02ac6651221c4bc2b742c184e79a",
+        "Node name for S&R": "easy convertAnything",
+        "aux_id": "yolain/ComfyUI-Easy-Use",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "string"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 211,
+      "type": "easy convertAnything",
+      "pos": [
+        980,
+        860
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 103,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "link": 368
+        }
+      ],
+      "outputs": [
+        {
+          "label": "string",
+          "name": "string",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            369
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0104f7f6a9ef02ac6651221c4bc2b742c184e79a",
+        "Node name for S&R": "easy convertAnything",
+        "aux_id": "yolain/ComfyUI-Easy-Use",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "string"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 212,
+      "type": "easy promptConcat",
+      "pos": [
+        1140,
+        920
+      ],
+      "size": [
+        210,
+        126
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 106,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "a",
+          "name": "prompt1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 369
+        },
+        {
+          "label": "b",
+          "name": "prompt2",
+          "shape": 7,
+          "type": "STRING",
+          "link": 370
+        }
+      ],
+      "outputs": [
+        {
+          "label": " ",
+          "name": "prompt",
+          "type": "STRING",
+          "slot_index": 0,
+          "links": [
+            390
+          ]
+        }
+      ],
+      "title": "String Concat",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "0104f7f6a9ef02ac6651221c4bc2b742c184e79a",
+        "Node name for S&R": "easy promptConcat",
+        "aux_id": "yolain/ComfyUI-Easy-Use",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        " x "
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 213,
+      "type": "easy ifElse",
+      "pos": [
+        640,
+        920
+      ],
+      "size": [
+        266.5548095703125,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 82,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_true",
+          "type": "*",
+          "link": 371
+        },
+        {
+          "name": "on_false",
+          "type": "*",
+          "link": 372
+        },
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "boolean"
+          },
+          "link": 373
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            357
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy ifElse",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 215,
+      "type": "easy ifElse",
+      "pos": [
+        770,
+        900
+      ],
+      "size": [
+        267.71929931640625,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 92,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_true",
+          "type": "*",
+          "link": 376
+        },
+        {
+          "name": "on_false",
+          "type": "*",
+          "link": 377
+        },
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "boolean"
+          },
+          "link": 378
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            386
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy ifElse",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 216,
+      "type": "easy ifElse",
+      "pos": [
+        640,
+        880
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 83,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_true",
+          "type": "*",
+          "link": 379
+        },
+        {
+          "name": "on_false",
+          "type": "*",
+          "link": 380
+        },
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "boolean"
+          },
+          "link": 381
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            376
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy ifElse",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 217,
+      "type": "GetImageSize",
+      "pos": [
+        350,
+        820
+      ],
+      "size": [
+        140.8524627685547,
+        124
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 45,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 382
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            361,
+            364,
+            377,
+            383,
+            391
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            358,
+            362,
+            365,
+            384,
+            392
+          ]
+        },
+        {
+          "name": "batch_size",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "GetImageSize"
+      },
+      "widgets_values": [
+        "width: 1024, height: 768\n batch size: 1"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 218,
+      "type": "easy compare",
+      "pos": [
+        510,
+        820
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 67,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "type": "*",
+          "link": 383
+        },
+        {
+          "name": "b",
+          "type": "*",
+          "link": 384
+        }
+      ],
+      "outputs": [
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "links": [
+            373,
+            381
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy compare",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        "a > b"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 220,
+      "type": "easy getNode",
+      "pos": [
+        640,
+        820
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            356
+          ]
+        }
+      ],
+      "title": "⬅️LEN_SEC",
+      "properties": {},
+      "widgets_values": [
+        "LEN_SEC"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 221,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        870,
+        900
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 98,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 386
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            368,
+            388
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss"
+      },
+      "widgets_values": [
+        "int(a/16)*16"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 223,
+      "type": "easy setNode",
+      "pos": [
+        980,
+        900
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 104,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 388
+        }
+      ],
+      "outputs": [],
+      "title": "➡️NEW_WIDTH",
+      "properties": {
+        "previousName": "NEW_WIDTH"
+      },
+      "widgets_values": [
+        "NEW_WIDTH"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 224,
+      "type": "easy setNode",
+      "pos": [
+        980,
+        940
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 102,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 389
+        }
+      ],
+      "outputs": [],
+      "title": "➡️NEW_HEIGHT",
+      "properties": {
+        "previousName": "NEW_HEIGHT"
+      },
+      "widgets_values": [
+        "NEW_HEIGHT"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 226,
+      "type": "easy getNode",
+      "pos": [
+        230,
+        820
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            382
+          ]
+        }
+      ],
+      "title": "⬅️IMAGE",
+      "properties": {},
+      "widgets_values": [
+        "IMAGE"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 228,
+      "type": "GetNode",
+      "pos": [
+        230,
+        900
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 8,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            363,
+            366,
+            372,
+            379,
+            393
+          ]
+        }
+      ],
+      "title": "⬅️MAX_SIZE",
+      "properties": {},
+      "widgets_values": [
+        "MAX_SIZE"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 209,
+      "type": "easy int",
+      "pos": [
+        510,
+        980
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 9,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "int",
+          "type": "INT",
+          "links": [
+            375
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy int",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        0
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 227,
+      "type": "MathExpression|pysssss",
+      "pos": [
+        510,
+        940
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 68,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 391
+        },
+        {
+          "name": "b",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 392
+        },
+        {
+          "name": "c",
+          "shape": 7,
+          "type": "INT,FLOAT,IMAGE,LATENT",
+          "link": 393
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            374
+          ]
+        },
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": null
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "MathExpression|pysssss"
+      },
+      "widgets_values": [
+        "(a-c)+(b-c)"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 214,
+      "type": "easy compare",
+      "pos": [
+        640,
+        960
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 84,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "type": "*",
+          "link": 374
+        },
+        {
+          "name": "b",
+          "type": "*",
+          "link": 375
+        }
+      ],
+      "outputs": [
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "links": [
+            359,
+            378
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy compare",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        "a >= b"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 231,
+      "type": "easy getNode",
+      "pos": [
+        -190,
+        -460
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 10,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            397
+          ]
+        }
+      ],
+      "title": "⬅️CLIP",
+      "properties": {},
+      "widgets_values": [
+        "CLIP"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 232,
+      "type": "PathchSageAttentionKJ",
+      "pos": [
+        390,
+        -440
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 85,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 401
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            402
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-kjnodes",
+        "ver": "9d7af919b91838fb22e31ad0107a6ddcf8bd7f3f",
+        "Node name for S&R": "PathchSageAttentionKJ",
+        "aux_id": "kijai/ComfyUI-KJNodes"
+      },
+      "widgets_values": [
+        "auto"
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 67,
+      "type": "ModelSamplingSD3",
+      "pos": [
+        380,
+        -580
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 70,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 400
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            401
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "ModelSamplingSD3",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        5.000000000000001
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 155,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        980
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 11,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            444
+          ]
+        }
+      ],
+      "title": "⬅️FRAME_NUM",
+      "properties": {},
+      "widgets_values": [
+        "FRAME_NUM"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 186,
+      "type": "easy setNode",
+      "pos": [
+        610,
+        -540
+      ],
+      "size": [
+        210,
+        58.79824447631836
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 99,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "link": 327
+        }
+      ],
+      "outputs": [],
+      "title": "➡️MODEL",
+      "properties": {
+        "previousName": "MODEL"
+      },
+      "widgets_values": [
+        "MODEL"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 233,
+      "type": "easy setNode",
+      "pos": [
+        370,
+        -350
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 71,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "link": 403
+        }
+      ],
+      "outputs": [],
+      "title": "➡️CLIP_L",
+      "properties": {
+        "previousName": "CLIP_L"
+      },
+      "widgets_values": [
+        "CLIP_L"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 195,
+      "type": "BlehModelPatchFastTerminate",
+      "pos": [
+        610,
+        -580
+      ],
+      "size": [
+        230.5333251953125,
+        26
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 93,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 402
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            327
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "ComfyUI-bleh",
+        "ver": "b58c9637c1deceb509676c02aad1f6e9135d14cf",
+        "Node name for S&R": "BlehModelPatchFastTerminate"
+      },
+      "widgets_values": [],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 222,
+      "type": "easy setNode",
+      "pos": [
+        980,
+        820
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 81,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 387
+        }
+      ],
+      "outputs": [],
+      "title": "➡️FRAME_NUM",
+      "properties": {
+        "previousName": "FRAME_NUM"
+      },
+      "widgets_values": [
+        "FRAME_NUM"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 204,
+      "type": "easy mathInt",
+      "pos": [
+        780,
+        820
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 44,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "type": "INT",
+          "widget": {
+            "name": "a"
+          },
+          "link": 356
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            385
+          ]
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy mathInt",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [
+        0,
+        24,
+        "multiply"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 219,
+      "type": "easy mathInt",
+      "pos": [
+        880,
+        820
+      ],
+      "size": [
+        268.0300598144531,
+        106
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 64,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "a",
+          "type": "INT",
+          "widget": {
+            "name": "a"
+          },
+          "link": 385
+        }
+      ],
+      "outputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            387
+          ]
+        }
+      ],
+      "title": "Math",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy mathInt"
+      },
+      "widgets_values": [
+        0,
+        1,
+        "add"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 237,
+      "type": "easy getNode",
+      "pos": [
+        20,
+        1160
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 12,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            405,
+            407
+          ]
+        }
+      ],
+      "title": "⬅️VAE",
+      "properties": {},
+      "widgets_values": [
+        "VAE"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 199,
+      "type": "KSampler",
+      "pos": [
+        560,
+        -210
+      ],
+      "size": [
+        300,
+        486
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 62,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 346
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 347
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 348
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 349
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": 446
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            418
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        26576766064006,
+        "randomize",
+        6,
+        1,
+        "euler",
+        "beta",
+        1
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 252,
+      "type": "easy setNode",
+      "pos": [
+        1210,
+        1320
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 47,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "float",
+          "type": "FLOAT",
+          "link": 421
+        }
+      ],
+      "outputs": [],
+      "title": "➡️FPS",
+      "properties": {
+        "previousName": "FPS"
+      },
+      "widgets_values": [
+        "FPS"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 253,
+      "type": "UpscaleModelLoader",
+      "pos": [
+        620,
+        1080
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 13,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "UPSCALE_MODEL",
+          "type": "UPSCALE_MODEL",
+          "links": [
+            423
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.23",
+        "Node name for S&R": "UpscaleModelLoader"
+      },
+      "widgets_values": [
+        "RealESRGAN_x2.pth"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 255,
+      "type": "ImageUpscaleWithModel",
+      "pos": [
+        840,
+        1200
+      ],
+      "size": [
+        221.96665954589844,
+        46
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 57,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "upscale_model",
+          "type": "UPSCALE_MODEL",
+          "link": 423
+        },
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 424
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            425
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.23",
+        "Node name for S&R": "ImageUpscaleWithModel"
+      },
+      "widgets_values": [],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 257,
+      "type": "ImageScaleBy",
+      "pos": [
+        840,
+        1080
+      ],
+      "size": [
+        220,
+        82
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 76,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 425
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            420
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.23",
+        "Node name for S&R": "ImageScaleBy"
+      },
+      "widgets_values": [
+        "lanczos",
+        1
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 260,
+      "type": "PlaySound|pysssss",
+      "pos": [
+        2060,
+        -150
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 87,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "any",
+          "type": "*",
+          "link": 427
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "shape": 6,
+          "type": "*",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-custom-scripts",
+        "ver": "1.2.5",
+        "Node name for S&R": "PlaySound|pysssss"
+      },
+      "widgets_values": [
+        "always",
+        0.5,
+        "notify.mp3"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 190,
+      "type": "easy setNode",
+      "pos": [
+        250,
+        140
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 73,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "link": 320
+        }
+      ],
+      "outputs": [],
+      "title": "➡️NEGATIVE",
+      "properties": {
+        "previousName": "NEGATIVE"
+      },
+      "widgets_values": [
+        "NEGATIVE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 191,
+      "type": "easy setNode",
+      "pos": [
+        390,
+        140
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 72,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "link": 321
+        }
+      ],
+      "outputs": [],
+      "title": "➡️POSITIVE",
+      "properties": {
+        "previousName": "POSITIVE"
+      },
+      "widgets_values": [
+        "POSITIVE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 251,
+      "type": "easy float",
+      "pos": [
+        1100,
+        1320
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 14,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "float",
+          "type": "FLOAT",
+          "links": [
+            421
+          ]
+        }
+      ],
+      "title": "50FPS",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy float"
+      },
+      "widgets_values": [
+        50
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 229,
+      "type": "SetNode",
+      "pos": [
+        310,
+        280
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 51,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "INT",
+          "type": "INT",
+          "link": 394
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "➡️MAX_SIZE",
+      "properties": {
+        "previousName": ""
+      },
+      "widgets_values": [
+        "MAX_SIZE"
+      ],
+      "color": "#1b4669",
+      "bgcolor": "#29699c"
+    },
+    {
+      "id": 151,
+      "type": "easy setNode",
+      "pos": [
+        310,
+        320
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 50,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "int",
+          "type": "INT",
+          "link": 274
+        }
+      ],
+      "outputs": [],
+      "title": "➡️LEN_SEC",
+      "properties": {
+        "previousName": "LEN_SEC"
+      },
+      "widgets_values": [
+        "LEN_SEC"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 188,
+      "type": "easy getNode",
+      "pos": [
+        690,
+        -250
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            346
+          ]
+        }
+      ],
+      "title": "⬅️MODEL",
+      "properties": {},
+      "widgets_values": [
+        "MODEL"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 146,
+      "type": "easy getNode",
+      "pos": [
+        820,
+        -250
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            347
+          ]
+        }
+      ],
+      "title": "⬅️POSITIVE",
+      "properties": {},
+      "widgets_values": [
+        "POSITIVE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 147,
+      "type": "easy getNode",
+      "pos": [
+        960,
+        -250
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 17,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            348
+          ]
+        }
+      ],
+      "title": "⬅️NEGATIVE",
+      "properties": {},
+      "widgets_values": [
+        "NEGATIVE"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 225,
+      "type": "easy setNode",
+      "pos": [
+        1280,
+        920
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 107,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": 390
+        }
+      ],
+      "outputs": [],
+      "title": "➡️NEW_RES",
+      "properties": {
+        "previousName": "NEW_RES"
+      },
+      "widgets_values": [
+        "NEW_RES"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 134,
+      "type": "easy showAnything",
+      "pos": [
+        90,
+        280
+      ],
+      "size": [
+        210,
+        88
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 48,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "anything",
+          "shape": 7,
+          "type": "*",
+          "link": 255
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "New Resolution",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy showAnything"
+      },
+      "widgets_values": [
+        "1024 x 768"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 138,
+      "type": "easy getNode",
+      "pos": [
+        310,
+        360
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 18,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            255
+          ]
+        }
+      ],
+      "title": "⬅️NEW_RES",
+      "properties": {},
+      "widgets_values": [
+        "NEW_RES"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 61,
+      "type": "UnetLoaderGGUF",
+      "pos": [
+        -330,
+        -580
+      ],
+      "size": [
+        240,
+        80
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 19,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            398
+          ]
+        }
+      ],
+      "title": "Unet Loader (GGUF) high noise",
+      "properties": {
+        "cnr_id": "comfyui-gguf",
+        "ver": "b3ec875a68d94b758914fd48d30571d953bb7a54",
+        "Node name for S&R": "UnetLoaderGGUF",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "Wan2.2-TI2V-5B-Q8_0.gguf"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 150,
+      "type": "easy int",
+      "pos": [
+        310,
+        180
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 20,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "int",
+          "type": "INT",
+          "links": [
+            274
+          ]
+        }
+      ],
+      "title": "Length in seconds (24fps)",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy int"
+      },
+      "widgets_values": [
+        5
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 96,
+      "type": "easy int",
+      "pos": [
+        90,
+        180
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 21,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "int",
+          "type": "INT",
+          "links": [
+            394
+          ]
+        }
+      ],
+      "title": "MAX SIZE",
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy int"
+      },
+      "widgets_values": [
+        1024
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 149,
+      "type": "easy getNode",
+      "pos": [
+        -40,
+        -210
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 22,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            271,
+            272
+          ]
+        }
+      ],
+      "title": "⬅️CLIP_L",
+      "properties": {},
+      "widgets_values": [
+        "CLIP_L"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 268,
+      "type": "Wan22ImageToVideoLatent",
+      "pos": [
+        -160,
+        820
+      ],
+      "size": [
+        211.88333129882812,
+        150
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 46,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 440
+        },
+        {
+          "name": "start_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 441
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 442
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 443
+        },
+        {
+          "name": "length",
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": 444
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            445
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "Wan22ImageToVideoLatent"
+      },
+      "widgets_values": [
+        1280,
+        704,
+        49,
+        1
+      ]
+    },
+    {
+      "id": 194,
+      "type": "easy getNode",
+      "pos": [
+        560,
+        -250
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 23,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            349
+          ]
+        }
+      ],
+      "title": "⬅️LATENT",
+      "properties": {},
+      "widgets_values": [
+        "LATENT"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 240,
+      "type": "easy blocker",
+      "pos": [
+        20,
+        1120
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 90,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "in",
+          "type": "*",
+          "link": 455
+        },
+        {
+          "name": "continue",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "continue"
+          },
+          "link": 409
+        }
+      ],
+      "outputs": [
+        {
+          "name": "out",
+          "type": "*",
+          "links": [
+            406
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy blocker"
+      },
+      "widgets_values": [
+        true
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 259,
+      "type": "easy cleanGpuUsed",
+      "pos": [
+        2060,
+        -190
+      ],
+      "size": [
+        157.38333129882812,
+        26
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 75,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "anything",
+          "type": "*",
+          "link": 426
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": [
+            427
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy cleanGpuUsed",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 244,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        1120
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 24,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            456
+          ]
+        }
+      ],
+      "title": "⬅️VIDEO_LATENT",
+      "properties": {},
+      "widgets_values": [
+        "VIDEO_LATENT"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 258,
+      "type": "easy getNode",
+      "pos": [
+        1660,
+        -250
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 25,
+      "mode": 4,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            429
+          ]
+        }
+      ],
+      "title": "⬅️FPS",
+      "properties": {},
+      "widgets_values": [
+        "FPS"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 261,
+      "type": "easy getNode",
+      "pos": [
+        1650,
+        -330
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 26,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            428
+          ]
+        }
+      ],
+      "title": "⬅️FINAL_VIDEO",
+      "properties": {},
+      "widgets_values": [
+        "FINAL_VIDEO"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 262,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        1660,
+        -210
+      ],
+      "size": [
+        370,
+        610.5
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 55,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 428
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "name": "frame_rate",
+          "type": "FLOAT",
+          "widget": {
+            "name": "frame_rate"
+          },
+          "link": 429
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": [
+            426
+          ]
+        }
+      ],
+      "title": "Final Upscaled Video",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.2",
+        "Node name for S&R": "VHS_VideoCombine",
+        "aux_id": "Kosinkadink/ComfyUI-VideoHelperSuite",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": {
+        "frame_rate": 16,
+        "loop_count": 0,
+        "filename_prefix": "wan22_5b/%date:yyyy-MM-dd%/upscaled/upscaled",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "upscaled_00013.mp4",
+            "subfolder": "wan22_5b\\2025-10-03\\upscaled",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 50,
+            "workflow": "upscaled_00013.png",
+            "fullpath": "E:\\SSD\\ComfyUI_windows_portable\\ComfyUI\\output\\wan22_5b\\2025-10-03\\upscaled\\upscaled_00013.mp4"
+          }
+        }
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 249,
+      "type": "easy getNode",
+      "pos": [
+        1280,
+        -250
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 27,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            419
+          ]
+        }
+      ],
+      "title": "⬅️VIDEO_GEN",
+      "properties": {},
+      "widgets_values": [
+        "VIDEO_GEN"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 238,
+      "type": "VAEDecodeTiled",
+      "pos": [
+        140,
+        1080
+      ],
+      "size": [
+        257.8999938964844,
+        150
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 94,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 452
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 405
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            413
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.57",
+        "Node name for S&R": "VAEDecodeTiled"
+      },
+      "widgets_values": [
+        768,
+        128,
+        128,
+        16
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 256,
+      "type": "easy getNode",
+      "pos": [
+        610,
+        1300
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 28,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            424
+          ]
+        }
+      ],
+      "title": "⬅️VIDEO_GEN",
+      "properties": {},
+      "widgets_values": [
+        "VIDEO_GEN"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 283,
+      "type": "easy setNode",
+      "pos": [
+        430,
+        1080
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 105,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "link": 463
+        }
+      ],
+      "outputs": [],
+      "title": "➡️VIDEO_DEC",
+      "properties": {
+        "previousName": "VIDEO_DEC"
+      },
+      "widgets_values": [
+        "VIDEO_DEC"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 280,
+      "type": "ImageFromBatch+",
+      "pos": [
+        -330,
+        1260
+      ],
+      "size": [
+        210,
+        82
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 58,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 469
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            470
+          ]
+        }
+      ],
+      "title": "ref color image",
+      "properties": {
+        "cnr_id": "comfyui_essentials",
+        "ver": "1.1.0",
+        "Node name for S&R": "ImageFromBatch+",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        0,
+        1
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 282,
+      "type": "easy imageColorMatch",
+      "pos": [
+        -180,
+        1260
+      ],
+      "size": [
+        210,
+        102
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 77,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image_ref",
+          "type": "IMAGE",
+          "link": 470
+        },
+        {
+          "name": "image_target",
+          "type": "IMAGE",
+          "link": 465
+        }
+      ],
+      "outputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "links": [
+            466
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy imageColorMatch"
+      },
+      "widgets_values": [
+        "mkl",
+        "Hide",
+        "ComfyUI"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 246,
+      "type": "easy setNode",
+      "pos": [
+        0,
+        1260
+      ],
+      "size": [
+        210,
+        50.00006103515625
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 89,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 466
+        }
+      ],
+      "outputs": [],
+      "title": "➡️VIDEO_GEN",
+      "properties": {
+        "previousName": "VIDEO_GEN"
+      },
+      "widgets_values": [
+        "VIDEO_GEN"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 284,
+      "type": "easy getNode",
+      "pos": [
+        -340,
+        1310
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 29,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            465,
+            469
+          ]
+        }
+      ],
+      "title": "⬅️VIDEO_DEC",
+      "properties": {},
+      "widgets_values": [
+        "VIDEO_DEC"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 254,
+      "type": "easy setNode",
+      "pos": [
+        1430,
+        1110
+      ],
+      "size": [
+        210,
+        34
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 95,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "link": 422
+        }
+      ],
+      "outputs": [],
+      "title": "➡️FINAL_VIDEO",
+      "properties": {
+        "previousName": "FINAL_VIDEO"
+      },
+      "widgets_values": [
+        "FINAL_VIDEO"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 245,
+      "type": "Switch any [Crystools]",
+      "pos": [
+        320,
+        1080
+      ],
+      "size": [
+        270,
+        78
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 100,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_true",
+          "type": "*",
+          "link": 413
+        },
+        {
+          "name": "on_false",
+          "type": "*",
+          "link": 414
+        },
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "boolean"
+          },
+          "link": 476
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            463
+          ]
+        }
+      ],
+      "title": "Switch",
+      "properties": {
+        "cnr_id": "comfyui-crystools",
+        "ver": "1.27.3",
+        "Node name for S&R": "Switch any [Crystools]"
+      },
+      "widgets_values": [
+        true
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 241,
+      "type": "easy blocker",
+      "pos": [
+        20,
+        1080
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 86,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "in",
+          "type": "*",
+          "link": 454
+        },
+        {
+          "name": "continue",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "continue"
+          },
+          "link": 475
+        }
+      ],
+      "outputs": [
+        {
+          "name": "out",
+          "type": "*",
+          "links": [
+            452
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy blocker"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 242,
+      "type": "easy getNode",
+      "pos": [
+        -330,
+        1080
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 30,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            477
+          ]
+        }
+      ],
+      "title": "⬅️USE_TILED",
+      "properties": {},
+      "widgets_values": [
+        "USE_TILED"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 243,
+      "type": "Logic NOT",
+      "pos": [
+        -80,
+        1080
+      ],
+      "size": [
+        270,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 78,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "boolean",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "boolean"
+          },
+          "link": 474
+        }
+      ],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            409
+          ]
+        }
+      ],
+      "title": "NOT",
+      "properties": {
+        "cnr_id": "was-node-suite-comfyui",
+        "ver": "1.0.2",
+        "Node name for S&R": "Logic NOT"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 290,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        -180,
+        1080
+      ],
+      "size": [
+        220,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 59,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "value",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "value"
+          },
+          "link": 477
+        }
+      ],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            474,
+            475,
+            476
+          ]
+        }
+      ],
+      "title": "bool",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.60",
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "widgets_values": [
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 239,
+      "type": "VAEDecode",
+      "pos": [
+        140,
+        1120
+      ],
+      "size": [
+        207.33799743652344,
+        46
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 96,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 406
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 407
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            414
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "VAEDecode",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 286,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        190,
+        1260
+      ],
+      "size": [
+        220,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 31,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            471
+          ]
+        }
+      ],
+      "title": "boolean",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.60",
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "widgets_values": [
+        true
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 287,
+      "type": "easy setNode",
+      "pos": [
+        330,
+        1260
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 60,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "link": 471
+        }
+      ],
+      "outputs": [],
+      "title": "➡️USE_TILED",
+      "properties": {
+        "previousName": "USE_TILED"
+      },
+      "widgets_values": [
+        "USE_TILED"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 277,
+      "type": "mxStop",
+      "pos": [
+        -130,
+        1150
+      ],
+      "size": [
+        200,
+        26
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 74,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "In",
+          "type": "*",
+          "link": 457
+        }
+      ],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            454,
+            455
+          ]
+        }
+      ],
+      "title": "Full Decode",
+      "properties": {
+        "cnr_id": "comfyui-mxtoolkit",
+        "ver": "0.9.92",
+        "Node name for S&R": "mxStop"
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 248,
+      "type": "easy setNode",
+      "pos": [
+        1110,
+        -250
+      ],
+      "size": [
+        210,
+        58
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 80,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "link": 418
+        }
+      ],
+      "outputs": [],
+      "title": "➡️VIDEO_LATENT",
+      "properties": {
+        "previousName": "VIDEO_LATENT"
+      },
+      "widgets_values": [
+        "VIDEO_LATENT"
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 273,
+      "type": "BlehTAEVideoDecode",
+      "pos": [
+        1050,
+        650
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 61,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "link": 478
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            450
+          ]
+        }
+      ],
+      "title": "TAEVideoDecode",
+      "properties": {
+        "cnr_id": "ComfyUI-bleh",
+        "ver": "9bb5c7d3dfe6ad825cc6fdac1a62bdcd4ad1d39f",
+        "Node name for S&R": "BlehTAEVideoDecode"
+      },
+      "widgets_values": [
+        "wan22",
+        false
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 291,
+      "type": "easy getNode",
+      "pos": [
+        880,
+        650
+      ],
+      "size": [
+        210,
+        50
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 32,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "*",
+          "type": "*",
+          "links": [
+            478
+          ]
+        }
+      ],
+      "title": "⬅️VIDEO_LATENT",
+      "properties": {},
+      "widgets_values": [
+        "VIDEO_LATENT"
+      ],
+      "color": "#223"
+    },
+    {
+      "id": 250,
+      "type": "RIFE VFI",
+      "pos": [
+        1100,
+        1080
+      ],
+      "size": [
+        310,
+        198
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 88,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "frames",
+          "type": "IMAGE",
+          "link": 420
+        },
+        {
+          "name": "optional_interpolation_states",
+          "shape": 7,
+          "type": "INTERPOLATION_STATES",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            422
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-frame-interpolation",
+        "ver": "1.0.7",
+        "Node name for S&R": "RIFE VFI"
+      },
+      "widgets_values": [
+        "rife47.pth",
+        10,
+        2,
+        true,
+        true,
+        1
+      ],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 235,
+      "type": "Fast Groups Bypasser (rgthree)",
+      "pos": [
+        -330,
+        560
+      ],
+      "size": [
+        280,
+        154
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 33,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": []
+        }
+      ],
+      "title": "Toggleable Features",
+      "properties": {
+        "matchColors": "Purple",
+        "matchTitle": "",
+        "showNav": false,
+        "showAllGraphs": true,
+        "sort": "alphanumeric",
+        "customSortAlphabet": "",
+        "toggleRestriction": "default"
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 200,
+      "type": "MarkdownNote",
+      "pos": [
+        -790,
+        -530
+      ],
+      "size": [
+        440,
+        190
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 34,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Use FastWan LORA",
+      "properties": {},
+      "widgets_values": [
+        "<h3>Speed Up Sampling with FastWan LoRA</h3>\n\n<p>To accelerate the sampling process, use the <b>FastWan LoRA</b>:</p>\n\n<p>\n<a href=\"https://huggingface.co/Kijai/WanVideo_comfy/blob/main/FastWan/Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16.safetensors\" target=\"_blank\">\nhttps://huggingface.co/Kijai/WanVideo_comfy/blob/main/FastWan/Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16.safetensors\n</a>\n</p>\n\n<p>After enabling it, set:</p>\n<ul>\n  <li><b>Steps:</b> 4–6</li>\n  <li><b>CFG:</b> 1.0</li>\n</ul>\n\n<p><b>Source:</b> <a href=\"https://huggingface.co/Kijai/WanVideo_comfy/tree/main/FastWan\" target=\"_blank\">Kijai</a></p>\n"
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    },
+    {
+      "id": 203,
+      "type": "MarkdownNote",
+      "pos": [
+        -790,
+        -290
+      ],
+      "size": [
+        440,
+        130
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 35,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Advices",
+      "properties": {},
+      "widgets_values": [
+        "<h3>Tips for <code>WAN 2.2 5B</code></h3>\n\n<p><b>Note:</b> The <code>WAN 2.2 5B</code> model doesn’t handle small resolutions or very short videos well.</p>\n\n<ul>\n  <li>Keep the <b>height above ~540</b> pixels and the <b>length above ~2 seconds</b> whenever possible. Higher values generally produce better results.</li>\n  <li>Low resolutions often lead to shaky camera motion and video glitches.</li>\n  <li><b>Vertical videos</b> tend to work best with this model.</li>\n</ul>\n"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 234,
+      "type": "Fast Groups Bypasser (rgthree)",
+      "pos": [
+        -40,
+        560
+      ],
+      "size": [
+        280,
+        130
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 36,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "OPT_CONNECTION",
+          "type": "*",
+          "links": null
+        }
+      ],
+      "title": "Toggleable Features",
+      "properties": {
+        "matchColors": "Brown",
+        "matchTitle": "",
+        "showNav": false,
+        "showAllGraphs": true,
+        "sort": "alphanumeric",
+        "customSortAlphabet": "",
+        "toggleRestriction": "default"
+      },
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 278,
+      "type": "easy cleanGpuUsed",
+      "pos": [
+        -330,
+        1160
+      ],
+      "size": [
+        157.38333129882812,
+        26
+      ],
+      "flags": {
+        "collapsed": true,
+        "pinned": true
+      },
+      "order": 54,
+      "mode": 4,
+      "inputs": [
+        {
+          "name": "anything",
+          "type": "*",
+          "link": 456
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "*",
+          "links": [
+            457
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.1",
+        "Node name for S&R": "easy cleanGpuUsed",
+        "aux_id": "yolain/ComfyUI-Easy-Use"
+      },
+      "widgets_values": [],
+      "color": "#223",
+      "bgcolor": "#335"
+    },
+    {
+      "id": 270,
+      "type": "easy seed",
+      "pos": [
+        90,
+        410
+      ],
+      "size": [
+        280,
+        110
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 37,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "links": [
+            446
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-easy-use",
+        "ver": "1.3.3",
+        "Node name for S&R": "easy seed"
+      },
+      "widgets_values": [
+        678271349515730,
+        "fixed",
+        null
+      ],
+      "color": "#233",
+      "bgcolor": "#355"
+    },
+    {
+      "id": 7,
+      "type": "CLIPTextEncode",
+      "pos": [
+        90,
+        140
+      ],
+      "size": [
+        269.3833312988281,
+        88
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 53,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 272
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            320
+          ]
+        }
+      ],
+      "title": "Negative Prompt",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "CLIPTextEncode",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，多余的手指，画得不好的手部，画得不好的脸部，畸形的，毁容的，形态畸形的肢体，手指融合，静止不动的画面，杂乱的背景，三条腿，背景人很多，倒着走"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 52,
+      "type": "LoadImage",
+      "pos": [
+        -330,
+        0
+      ],
+      "size": [
+        410,
+        520
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 38,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            241
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "LoadImage",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "00006-1907190521.png",
+        "image"
+      ],
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 63,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        1250,
+        -210
+      ],
+      "size": [
+        370,
+        610.5
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 56,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 419
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": []
+        }
+      ],
+      "title": "VAE Decoded Video",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.2",
+        "Node name for S&R": "VHS_VideoCombine",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "wan22_5b/%date:yyyy-MM-dd%/video",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "video_00015.mp4",
+            "subfolder": "wan22_5b\\2025-10-03",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 24,
+            "workflow": "video_00015.png",
+            "fullpath": "E:\\SSD\\ComfyUI_windows_portable\\ComfyUI\\output\\wan22_5b\\2025-10-03\\video_00015.mp4"
+          }
+        }
+      },
+      "color": "#2a363b",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 230,
+      "type": "Power Lora Loader (rgthree)",
+      "pos": [
+        -70,
+        -580
+      ],
+      "size": [
+        430,
+        230
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 49,
+      "mode": 0,
+      "inputs": [
+        {
+          "dir": 3,
+          "name": "model",
+          "type": "MODEL",
+          "link": 398
+        },
+        {
+          "dir": 3,
+          "name": "clip",
+          "type": "CLIP",
+          "link": 397
+        }
+      ],
+      "outputs": [
+        {
+          "dir": 4,
+          "name": "MODEL",
+          "shape": 3,
+          "type": "MODEL",
+          "links": [
+            400
+          ]
+        },
+        {
+          "dir": 4,
+          "name": "CLIP",
+          "shape": 3,
+          "type": "CLIP",
+          "links": [
+            403
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "rgthree-comfy",
+        "ver": "1.0.2509092031",
+        "Show Strengths": "Single Strength"
+      },
+      "widgets_values": [
+        {},
+        {
+          "type": "PowerLoraLoaderHeaderWidget"
+        },
+        {
+          "on": true,
+          "lora": "wan5b\\Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16.safetensors",
+          "strength": 0.6,
+          "strengthTwo": null
+        },
+        {},
+        ""
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 294,
+      "type": "MarkdownNote",
+      "pos": [
+        250,
+        560
+      ],
+      "size": [
+        210,
+        120
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 39,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "EasySeed",
+      "properties": {},
+      "widgets_values": [
+        "<p>Set <code>control after generate</code> to <code>fixed</code> when using the two steps option (using taew_2.2 for previewing)</p> \n\n<p>Clicking <code>Manual Random Seed</code> will change the seed to another random value and start generating.</p>"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 6,
+      "type": "CLIPTextEncode",
+      "pos": [
+        90,
+        -250
+      ],
+      "size": [
+        460.81402587890625,
+        350
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 52,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 271
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            321
+          ]
+        }
+      ],
+      "title": "Positive Prompt",
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.3.46",
+        "Node name for S&R": "CLIPTextEncode",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": [
+        "The girl is sitting on a wooden bench, holding a chocolate bar in her right hand. She brings the chocolate bar to her mouth, taking a bite. Her mouth closes around the chocolate, she chews slowly, savoring the taste. Her eyes are looking to the side, a slight smile playing on her lips. She raises the chocolate bar to her mouth again, takes another bite, chewing and swallowing. She holds a cup of coffee on the bench beside her, occasionally glancing at it. Her hair gently sways in a subtle breeze, bouncing slightly as she moves."
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 274,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        870,
+        -210
+      ],
+      "size": [
+        370,
+        610.5
+      ],
+      "flags": {
+        "collapsed": false,
+        "pinned": true
+      },
+      "order": 79,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 450
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": []
+        }
+      ],
+      "title": "TAEW2_2 preview",
+      "properties": {
+        "cnr_id": "comfyui-videohelpersuite",
+        "ver": "1.7.2",
+        "Node name for S&R": "VHS_VideoCombine",
+        "widget_ue_connectable": {}
+      },
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "wan22_5b/%date:yyyy-MM-dd%/preview/preview",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": false,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": false,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "preview_00017.mp4",
+            "subfolder": "wan22_5b\\2025-10-03\\preview",
+            "type": "temp",
+            "format": "video/h264-mp4",
+            "frame_rate": 24,
+            "workflow": "preview_00017.png",
+            "fullpath": "E:\\SSD\\ComfyUI_windows_portable\\ComfyUI\\temp\\wan22_5b\\2025-10-03\\preview\\preview_00017.mp4"
+          }
+        }
+      },
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 293,
+      "type": "MarkdownNote",
+      "pos": [
+        -790,
+        530
+      ],
+      "size": [
+        440,
+        200
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 40,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Toggleable Features",
+      "properties": {},
+      "widgets_values": [
+        "<p>The workflow includes several options you can enable/disable to customize the output:</p>\n\n\n<ul>\n  <li><b>Enable Fast taew2_2 Preview</b> – Uses <code>taew2_2</code> for fast preview decoding.</li>\n  <li><b>Enable Sage Attention</b> – Enable the use of  Sage Attention during generation.</li>\n  <li><b>Enable Two Steps Process</b> – Runs first with <code>taew2_2</code> preview, then with full <code>wan2.2_vae</code> decoding.</li>\n  <li><b>Enable Use Tiled VAE</b> – Uses tiled VAE decoding for handling larger resolutions.</li>\n  <li><b>Enable Color Correction</b> – Calibrates video colors using the first frame as reference.</li>\n  <li><b>Enable Interpolate</b> – Interpolates the video to <b>50 FPS</b> for smoother motion.</li>\n  <li><b>Enable Upscale</b> – Upscales the video using the model selected in the <b>“upscale” group</b>.</li>\n  <li><b>Enable Upscaled Video Show/Save</b> – Displays and saves the upscaled video.</li>\n</ul>\n"
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 279,
+      "type": "MarkdownNote",
+      "pos": [
+        -790,
+        -110
+      ],
+      "size": [
+        440,
+        590
+      ],
+      "flags": {
+        "pinned": true
+      },
+      "order": 41,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "About this workflow",
+      "properties": {},
+      "widgets_values": [
+        "<h2>VAE Speed Note</h2>\n\n<p><b>The <code>wan2.2_vae</code> is slooooooooow...</b></p>\n\n<p>Sometimes the VAE decode process takes longer than the generation itself.</p>\n\n<p>This workflow allows <b>partially decoding</b> the latent video using the <code>taew2_2</code> model, which is extremely fast (usually ~1 second, depending on video length and resolution), but slightly reduces video quality.</p>\n\n<p>By using <code>taew2_2</code> to create a preview, you can quickly decide if the video is worth keeping or needs prompt/setting changes <i>before</i> running the slow <code>wan2.2_vae</code>. This saves a lot of time, especially on lower-end hardware.</p>\n\n<hr>\n\n<h3>How to Use</h3>\n<ul>\n  <li>Step 1: On the first run, the workflow generates the video and decodes it with the <code>taew2_2</code> model (fast preview).</li>\n  <li>Step 2: If nothing is changed, the next run will decode the same latent video using the full <code>wan2.2_vae</code> model. After that, further processing (upscale/interpolation) will be applied, if enabled.</li>\n</ul>\n\n<h3><b>Important:</b> The seed must be fixed. If it changes, a new video will be generated, and the workflow won’t decode the same latent with the full <code>wan2.2_vae</code>.</h3>\n\n\n<p><b>Download the <code>taew2_2</code> model here:</b><br>\n<a href=\"https://github.com/madebyollin/taehv/blob/main/taew2_2.pth\" target=\"_blank\">\nhttps://github.com/madebyollin/taehv/blob/main/taew2_2.pth\n</a></p>\n\n<p>Place the file in:<br>\n<code>ComfyUI\\models\\vae_approx\\</code></p>\n\n<hr>\n<h3>Quality of <code>taew2_2</code> Decode</h3>\n\n<p>While the <code>taew2_2</code> model trades some accuracy for speed, the quality loss is not always severe. In many cases, the decoded output remains quite usable, especially for previews, quick iterations, or even final outputs where absolute fidelity is not critical.</p>\n\n<p>Depending on the video length, resolution, and content, results from <code>taew2_2</code> may be good enough to skip the slower <code>wan2.2_vae</code> decoding step entirely.</p>\n\n<p><b>Tip:</b> To save the video preview, enable the <code>save_output</code> option in the <b>TAEW2_2 preview</b> node.</p>\n\n\n"
+      ],
+      "color": "#323",
+      "bgcolor": "#535"
+    }
+  ],
+  "links": [
+    [
+      241,
+      52,
+      0,
+      125,
+      0,
+      "*"
+    ],
+    [
+      255,
+      138,
+      0,
+      134,
+      0,
+      "*"
+    ],
+    [
+      259,
+      39,
+      0,
+      141,
+      0,
+      "*"
+    ],
+    [
+      270,
+      38,
+      0,
+      148,
+      0,
+      "*"
+    ],
+    [
+      271,
+      149,
+      0,
+      6,
+      0,
+      "CLIP"
+    ],
+    [
+      272,
+      149,
+      0,
+      7,
+      0,
+      "CLIP"
+    ],
+    [
+      274,
+      150,
+      0,
+      151,
+      0,
+      "*"
+    ],
+    [
+      320,
+      7,
+      0,
+      190,
+      0,
+      "*"
+    ],
+    [
+      321,
+      6,
+      0,
+      191,
+      0,
+      "*"
+    ],
+    [
+      327,
+      195,
+      0,
+      186,
+      0,
+      "*"
+    ],
+    [
+      346,
+      188,
+      0,
+      199,
+      0,
+      "MODEL"
+    ],
+    [
+      347,
+      146,
+      0,
+      199,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      348,
+      147,
+      0,
+      199,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      349,
+      194,
+      0,
+      199,
+      3,
+      "LATENT"
+    ],
+    [
+      356,
+      220,
+      0,
+      204,
+      0,
+      "INT"
+    ],
+    [
+      357,
+      213,
+      0,
+      205,
+      0,
+      "*"
+    ],
+    [
+      358,
+      217,
+      1,
+      205,
+      1,
+      "*"
+    ],
+    [
+      359,
+      214,
+      0,
+      205,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      360,
+      205,
+      0,
+      206,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      361,
+      217,
+      0,
+      207,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      362,
+      217,
+      1,
+      207,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      363,
+      228,
+      0,
+      207,
+      2,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      364,
+      217,
+      0,
+      208,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      365,
+      217,
+      1,
+      208,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      366,
+      228,
+      0,
+      208,
+      2,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      367,
+      206,
+      0,
+      210,
+      0,
+      "*"
+    ],
+    [
+      368,
+      221,
+      0,
+      211,
+      0,
+      "*"
+    ],
+    [
+      369,
+      211,
+      0,
+      212,
+      0,
+      "STRING"
+    ],
+    [
+      370,
+      210,
+      0,
+      212,
+      1,
+      "STRING"
+    ],
+    [
+      371,
+      207,
+      0,
+      213,
+      0,
+      "*"
+    ],
+    [
+      372,
+      228,
+      0,
+      213,
+      1,
+      "*"
+    ],
+    [
+      373,
+      218,
+      0,
+      213,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      374,
+      227,
+      0,
+      214,
+      0,
+      "*"
+    ],
+    [
+      375,
+      209,
+      0,
+      214,
+      1,
+      "*"
+    ],
+    [
+      376,
+      216,
+      0,
+      215,
+      0,
+      "*"
+    ],
+    [
+      377,
+      217,
+      0,
+      215,
+      1,
+      "*"
+    ],
+    [
+      378,
+      214,
+      0,
+      215,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      379,
+      228,
+      0,
+      216,
+      0,
+      "*"
+    ],
+    [
+      380,
+      208,
+      0,
+      216,
+      1,
+      "*"
+    ],
+    [
+      381,
+      218,
+      0,
+      216,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      382,
+      226,
+      0,
+      217,
+      0,
+      "IMAGE"
+    ],
+    [
+      383,
+      217,
+      0,
+      218,
+      0,
+      "*"
+    ],
+    [
+      384,
+      217,
+      1,
+      218,
+      1,
+      "*"
+    ],
+    [
+      385,
+      204,
+      0,
+      219,
+      0,
+      "INT"
+    ],
+    [
+      386,
+      215,
+      0,
+      221,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      387,
+      219,
+      0,
+      222,
+      0,
+      "*"
+    ],
+    [
+      388,
+      221,
+      0,
+      223,
+      0,
+      "*"
+    ],
+    [
+      389,
+      206,
+      0,
+      224,
+      0,
+      "*"
+    ],
+    [
+      390,
+      212,
+      0,
+      225,
+      0,
+      "*"
+    ],
+    [
+      391,
+      217,
+      0,
+      227,
+      0,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      392,
+      217,
+      1,
+      227,
+      1,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      393,
+      228,
+      0,
+      227,
+      2,
+      "INT,FLOAT,IMAGE,LATENT"
+    ],
+    [
+      394,
+      96,
+      0,
+      229,
+      0,
+      "*"
+    ],
+    [
+      397,
+      231,
+      0,
+      230,
+      1,
+      "CLIP"
+    ],
+    [
+      398,
+      61,
+      0,
+      230,
+      0,
+      "MODEL"
+    ],
+    [
+      400,
+      230,
+      0,
+      67,
+      0,
+      "MODEL"
+    ],
+    [
+      401,
+      67,
+      0,
+      232,
+      0,
+      "MODEL"
+    ],
+    [
+      402,
+      232,
+      0,
+      195,
+      0,
+      "MODEL"
+    ],
+    [
+      403,
+      230,
+      1,
+      233,
+      0,
+      "*"
+    ],
+    [
+      405,
+      237,
+      0,
+      238,
+      1,
+      "VAE"
+    ],
+    [
+      406,
+      240,
+      0,
+      239,
+      0,
+      "LATENT"
+    ],
+    [
+      407,
+      237,
+      0,
+      239,
+      1,
+      "VAE"
+    ],
+    [
+      409,
+      243,
+      0,
+      240,
+      1,
+      "BOOLEAN"
+    ],
+    [
+      413,
+      238,
+      0,
+      245,
+      0,
+      "*"
+    ],
+    [
+      414,
+      239,
+      0,
+      245,
+      1,
+      "*"
+    ],
+    [
+      418,
+      199,
+      0,
+      248,
+      0,
+      "*"
+    ],
+    [
+      419,
+      249,
+      0,
+      63,
+      0,
+      "IMAGE"
+    ],
+    [
+      420,
+      257,
+      0,
+      250,
+      0,
+      "IMAGE"
+    ],
+    [
+      421,
+      251,
+      0,
+      252,
+      0,
+      "*"
+    ],
+    [
+      422,
+      250,
+      0,
+      254,
+      0,
+      "*"
+    ],
+    [
+      423,
+      253,
+      0,
+      255,
+      0,
+      "UPSCALE_MODEL"
+    ],
+    [
+      424,
+      256,
+      0,
+      255,
+      1,
+      "IMAGE"
+    ],
+    [
+      425,
+      255,
+      0,
+      257,
+      0,
+      "IMAGE"
+    ],
+    [
+      426,
+      262,
+      0,
+      259,
+      0,
+      "*"
+    ],
+    [
+      427,
+      259,
+      0,
+      260,
+      0,
+      "*"
+    ],
+    [
+      428,
+      261,
+      0,
+      262,
+      0,
+      "IMAGE"
+    ],
+    [
+      429,
+      258,
+      0,
+      262,
+      4,
+      "FLOAT"
+    ],
+    [
+      440,
+      142,
+      0,
+      268,
+      0,
+      "VAE"
+    ],
+    [
+      441,
+      139,
+      0,
+      268,
+      1,
+      "IMAGE"
+    ],
+    [
+      442,
+      128,
+      0,
+      268,
+      2,
+      "INT"
+    ],
+    [
+      443,
+      127,
+      0,
+      268,
+      3,
+      "INT"
+    ],
+    [
+      444,
+      155,
+      0,
+      268,
+      4,
+      "INT"
+    ],
+    [
+      445,
+      268,
+      0,
+      183,
+      0,
+      "*"
+    ],
+    [
+      446,
+      270,
+      0,
+      199,
+      4,
+      "INT"
+    ],
+    [
+      450,
+      273,
+      0,
+      274,
+      0,
+      "IMAGE"
+    ],
+    [
+      452,
+      241,
+      0,
+      238,
+      0,
+      "LATENT"
+    ],
+    [
+      454,
+      277,
+      0,
+      241,
+      0,
+      "*"
+    ],
+    [
+      455,
+      277,
+      0,
+      240,
+      0,
+      "*"
+    ],
+    [
+      456,
+      244,
+      0,
+      278,
+      0,
+      "*"
+    ],
+    [
+      457,
+      278,
+      0,
+      277,
+      0,
+      "*"
+    ],
+    [
+      463,
+      245,
+      0,
+      283,
+      0,
+      "*"
+    ],
+    [
+      465,
+      284,
+      0,
+      282,
+      1,
+      "IMAGE"
+    ],
+    [
+      466,
+      282,
+      0,
+      246,
+      0,
+      "*"
+    ],
+    [
+      469,
+      284,
+      0,
+      280,
+      0,
+      "IMAGE"
+    ],
+    [
+      470,
+      280,
+      0,
+      282,
+      0,
+      "IMAGE"
+    ],
+    [
+      471,
+      286,
+      0,
+      287,
+      0,
+      "*"
+    ],
+    [
+      474,
+      290,
+      0,
+      243,
+      0,
+      "BOOLEAN"
+    ],
+    [
+      475,
+      290,
+      0,
+      241,
+      1,
+      "BOOLEAN"
+    ],
+    [
+      476,
+      290,
+      0,
+      245,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      477,
+      242,
+      0,
+      290,
+      0,
+      "BOOLEAN"
+    ],
+    [
+      478,
+      291,
+      0,
+      273,
+      0,
+      "LATENT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "WAN 2.2 5b",
+      "bounding": [
+        -340,
+        -320,
+        1970,
+        1050
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 5,
+      "title": "Models and LORAs",
+      "bounding": [
+        -340,
+        -650,
+        1190,
+        310
+      ],
+      "color": "#b58b2a",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 6,
+      "title": "Latent Video",
+      "bounding": [
+        -340,
+        750,
+        540,
+        240
+      ],
+      "color": "#b58b2a",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 7,
+      "title": "Size set",
+      "bounding": [
+        220,
+        750,
+        1200,
+        240
+      ],
+      "color": "#b58b2a",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 8,
+      "title": "Sage Attention",
+      "bounding": [
+        380,
+        -510,
+        210,
+        80
+      ],
+      "color": "#a1309b",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 9,
+      "title": "VAE Decode",
+      "bounding": [
+        -340,
+        1010,
+        930,
+        160
+      ],
+      "color": "#b58b2a",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 10,
+      "title": "Interpolate",
+      "bounding": [
+        1090,
+        1010,
+        330,
+        320
+      ],
+      "color": "#b06634",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 11,
+      "title": "Upscale",
+      "bounding": [
+        610,
+        1010,
+        460,
+        250
+      ],
+      "color": "#b06634",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 12,
+      "title": "Upscaled video show/save",
+      "bounding": [
+        1650,
+        -320,
+        390,
+        1050
+      ],
+      "color": "#b06634",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 13,
+      "title": "Color correction",
+      "bounding": [
+        -340,
+        1190,
+        330,
+        80
+      ],
+      "color": "#b06634",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 14,
+      "title": "Use Tiled VAE",
+      "bounding": [
+        160,
+        1190,
+        160,
+        80
+      ],
+      "color": "#a1309b",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 15,
+      "title": "Two steps process",
+      "bounding": [
+        -150,
+        1080,
+        160,
+        80
+      ],
+      "color": "#a1309b",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    },
+    {
+      "id": 17,
+      "title": "Fast taew2_2 preview",
+      "bounding": [
+        870,
+        -240,
+        370,
+        900
+      ],
+      "color": "#a1309b",
+      "font_size": 24,
+      "flags": {
+        "pinned": true
+      }
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.6297899355000028,
+      "offset": [
+        1402.3191891656377,
+        836.1553139651038
+      ]
+    },
+    "frontendVersion": "1.26.13",
+    "VHS_latentpreview": true,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true,
+    "ue_links": [],
+    "links_added_by_ue": []
+  },
+  "version": 0.4
+}
