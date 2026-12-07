@@ -10,7 +10,7 @@
 |---|---|---|---|
 | **Wan2.2 Remix I2V 14B fp8** (HIGH/LOW) | 불명확 (Civitai) | **현재 최종.** HIGH euler cfg1 2step → LOW lcm 4step, shift 12, NAG 15, 첫·끝 프레임 동일(FLF), RIFE ×4. 512 28s / **640 46s** / 768 74s (5s 영상). id 0.92~0.96, 입 벌림·치아 변형 최소 | `OUT/wan22_exp/s1~s8` (s8_640_final = 최종 샘플) |
 | Wan2.2 Remix GGUF Q3 | 불명확 | 초기 Civitai 웹 워크플로 재현. ~210s, 카툰 치아·입 벌림 심함 → fp8로 교체 | `OUT/wan22_remix_gguf` |
-| Remix fp8 초기 튜닝 (teethfast, 업스케일 2x/4x) | | 41f + RIFE ×4로 시간 단축, 업스케일 비교 | `OUT/wan22_remix_fp8` |
+| Remix fp8 초기 튜닝 (teethfast, 업스케일 2x/4x) | | 41f + RIFE ×4로 시간 단축, 업스케일 비교. 방법 정리 `assets/fast_motion_interpolation.md` | `OUT/wan22_remix_fp8` |
 | Remix fp8 10s + Nomos ×1.5 | | 81f, 960×1440, ~200s/영상. 표정·자세 9종 | `OUT/wan22_exp/s10_pose_expr` |
 | Remix fp8 + **Qwen 편집 효과** | | 미백/교정/할리우드/누렇게/젊게/많이 젊게/늙게/화장 × 6명. `X_`=원본→편집 변화, `R_`=편집본 동작 (96개) | `OUT/wan22_exp/s11_effects` |
 | **공식 Wan2.2 14B + lightx2v LoRA** (fatberg 레시피) | **Apache-2.0** | turn 동작 실사용 가능, Remix보다 id·치아 보존 약간 낮음. FB_nag15가 최선 → **상업용 대안** | `OUT/wan22_exp/s12_fatberg`, 기록 `assets/workflow/i2v_first_last_frame/implement.md` |
